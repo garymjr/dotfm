@@ -1,0 +1,17 @@
+# dotfm config
+# Maps files in this repo to their destination paths
+# Format: [destination_path] with path = "local_file_or_dir"
+# Supports ~ for home directory expansion
+
+# Example mappings (uncomment and modify for your use):
+# ["~/.vimrc"]
+# path = "vim/vimrc"
+
+# ["~/.zshrc"]
+# path = "zsh/zshrc"
+
+# ["~/.gitconfig"]
+# path = "git/gitconfig"
+
+["~/.config/nvim"]
+path = "nvim/nvim"
